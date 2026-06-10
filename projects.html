@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ganesh – selected project showcase with accessible cards and live demos." />
+  <title>Projects • Ganesh</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav role="navigation" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌓</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section aria-label="Projects" class="projects-section">
+      <h1>Projects</h1>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <img src="data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='250'><rect width='100%25' height='100%25' fill='%23666'/></svg>" alt="Project 1 screenshot" class="project-img" />
+          <div class="card-content">
+            <h2>Accessible Dashboard</h2>
+            <p>A React dashboard built with WCAG‑AA practices, keyboard navigation and ARIA live regions.</p>
+            <a href="#" class="project-link">Live Demo</a>
+          </div>
+        </article>
+        <!-- Project 2 -->
+        <article class="project-card">
+          <img src="data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='250'><rect width='100%25' height='100%25' fill='%23333'/></svg>" alt="Project 2 screenshot" class="project-img" />
+          <div class="card-content">
+            <h2>UI Component Library</h2>
+            <p>Reusable, theme‑aware UI components with built‑in accessibility checks.</p>
+            <a href="#" class="project-link">GitHub</a>
+          </div>
+        </article>
+        <!-- Project 3 -->
+        <article class="project-card">
+          <img src="data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='250'><rect width='100%25' height='100%25' fill='%23444'/></svg>" alt="Project 3 screenshot" class="project-img" />
+          <div class="card-content">
+            <h2>Portfolio Site</h2>
+            <p>The very site you are looking at – a fully accessible, SEO‑optimized personal portfolio.</p>
+            <a href="index.html" class="project-link">View Site</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Ganesh. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

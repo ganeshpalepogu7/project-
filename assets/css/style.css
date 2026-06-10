@@ -1,0 +1,188 @@
+/* assets/css/style.css */
+/* Root variables for light/dark themes */
+:root {
+  --color-bg-light: hsl(210, 20%, 98%);
+  --color-bg-dark: hsl(210, 25%, 12%);
+  --color-primary: hsl(210, 80%, 55%);
+  --color-bg-gradient: linear-gradient(135deg, hsl(210, 60%, 20%), hsl(210, 30%, 40%));
+  --color-primary-dark: hsl(210, 80%, 45%);
+  --color-text-light: hsl(210, 30%, 10%);
+  --color-text-dark: hsl(210, 30%, 95%);
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-bg-dark: rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: var(--color-bg-dark);
+    --color-text: var(--color-text-dark);
+    --glass-bg: var(--glass-bg-dark);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-bg: var(--color-bg-light);
+    --color-text: var(--color-text-light);
+  }
+}
+
+html {
+  background: var(--color-bg-gradient);
+  color: var(--color-text);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header, nav, main, footer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Glassmorphism container */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: var(--color-primary);
+  text-decoration: none;
+  margin: 0 0.5rem;
+  font-weight: 600;
+}
+
+nav a:focus, nav a:hover {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Hero section */
+.hero {
+  position: relative;
+  text-align: center;
+  color: var(--color-text);
+}
+.hero img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.hero .hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0,0,0,0.4);
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+.hero .hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: none;
+  z-index: -1;
+}
+
+/* Buttons */
+button {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover, button:focus {
+  background: var(--color-primary-dark);
+  outline: 2px solid var(--color-primary);
+}
+
+/* Form styles */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+input, textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+}
+input:focus, textarea:focus {
+  outline: 2px solid var(--color-primary);
+}
+
+/* Focus visible for all interactive elements */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Responsive grid for projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.project-card {
+  background: var(--glass-bg);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+.project-card:hover, .project-card:focus-within {
+  transform: translateY(-5px);
+  outline: 2px solid var(--color-primary);
+}
+.project-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.project-card .card-content {
+  padding: 1rem;
+}
+
+/* Dark mode toggle */
+#theme-toggle {
+  background: none;
+  border: none;
+  color: var(--color-text);
+  font-size: 1.2rem;
+  cursor: pointer;
+}

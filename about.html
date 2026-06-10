@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about [Your Name] – background, skills, and design philosophy.">
+  <title>About • [Your Name]</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav role="navigation" aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">🌓</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section aria-label="Profile" class="profile-section">
+      <img src="data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' width='250' height='250'><rect width='100%25' height='100%25' fill='%23cccccc'/></svg>" alt="[Your Name] portrait" class="profile-img">
+      <article>
+        <h1>About Me</h1>
+        <p>Hello! I’m a front‑end engineer with a passion for creating performant, accessible, and visually engaging user experiences. I love translating design concepts into clean, modular code.</p>
+        <h2>Skills</h2>
+        <ul class="skill-list">
+          <li>HTML & Semantic markup</li>
+          <li>CSS & Flexbox/Grid</li>
+          <li>JavaScript (ES6+), TypeScript</li>
+          <li>Accessibility (WCAG 2.2 AA)</li>
+          <li>Performance & SEO optimisation</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> [Your Name]. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
